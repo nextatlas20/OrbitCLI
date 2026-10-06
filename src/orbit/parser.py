@@ -1,2 +1,2 @@
 def parse(text):
-    return text
+    return text.strip()
